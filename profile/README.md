@@ -8,7 +8,7 @@ A digital marketplace project combining product design, frontend development, ba
 
 ## The project
 
-Founded in 2023 by [Nikita Vakhrushev / torroixq](https://github.com/catoo-hub). Work includes interface design in Figma, frontend engineering, and coordinating AI-assisted development of a NestJS microservices backend with PostgreSQL, Prisma, GraphQL, gRPC, and Protocol Buffers. Payment integrations and an internal balance system are part of the development work.
+Founded in 2023 by [Nikita Vakhrushev / torroixq](https://github.com/catoo-hub). Nikita leads product design and architecture, with his engineering work focused mainly on the backend. A significant part of the implementation is AI-assisted; a colleague also contributed to the frontend. The backend uses NestJS microservices with PostgreSQL, Prisma, GraphQL, gRPC, and Protocol Buffers. Payment integrations and an internal balance system are part of the development work.
 
 ## Public work
 
