@@ -1,38 +1,19 @@
-# О нас
+# AEPSTORE
 
-## Добро пожаловать в **aepstore**!
+[English](../README.md) · [Русский](../README-RU.md)
 
-**aepstore** — это современная платформа для продажи и монетизации ваших проектов. Мы создали сервис, где разработчики, дизайнеры и креативные специалисты могут свободно продавать результаты своего труда без лишних барьеров и сложностей.
+A digital marketplace project combining product design, frontend development, backend architecture, and payment functionality.
 
-### Почему выбирают нас?
+**Status: under active development. The marketplace has not publicly launched.**
 
-🌍 **Доступность без границ**  
-Работайте без необходимости в VPN или иностранных платежных системах. Никаких зарубежных аккаунтов PayPal — всё максимально просто и понятно.
+## The project
 
-💎 **Полностью бесплатно**  
-Основной функционал платформы предоставляется совершенно бесплатно. Мы существуем благодаря поддержке нашего сообщества через добровольные подписки и донаты, которые помогают нам развивать сервис.
+Founded in 2023 by [Nikita Vakhrushev / torroixq](https://github.com/catoo-hub). Work includes interface design in Figma, frontend engineering, and coordinating AI-assisted development of a NestJS microservices backend with PostgreSQL, Prisma, GraphQL, gRPC, and Protocol Buffers. Payment integrations and an internal balance system are part of the development work.
 
-🔒 **Прозрачность и честность**  
-Никаких скрытых комиссий, подводных камней или неожиданных условий. Всё предельно ясно и открыто — вы полностью контролируете свои проекты и заработок.
+## Public work
 
-🇷🇺 **Идеальное решение для России**  
-Сервис разработан с учетом особенностей российского рынка, но при этом отлично работает и в других странах. Где бы вы ни находились, aepstore открыт для вас.
+[AVFI — Aepstore Video Frame Interpolation](https://github.com/aepstore-dev/AVFI) is a Windows desktop application for video interpolation and experimental neural rendering. Its README documents releases, hardware requirements, and known limitations.
 
-### Наша миссия
+## Contact
 
-Мы стремимся создать справедливую и доступную экосистему для творческих людей и разработчиков, где каждый может монетизировать свои идеи и проекты без лишних препятствий. Ваш талант заслуживает признания и справедливого вознаграждения.
-
-### Свяжитесь с нами
-
-📱 **Социальные сети:**
-- Telegram: [t.me/aepstore_official](https://t.me/aepstore_official)
-- VK: [vk.com/aepstore_official](https://vk.com/aepstore_official)
-- Discord: [discord.gg/6K2gaHpXF9](https://discord.gg/6K2gaHpXF9)
-
-🌐 **Сайт:** [aepstore.net](https://aepstore.net)
-
-📧 **Коммерческие предложения и вопросы:** [contact@anata.moe](mailto:contact@anata.moe)
-
----
-
-**Присоединяйтесь к aepstore и начните монетизировать свои проекты уже сегодня!**
+[Design portfolio](https://www.behance.net/1kurumi) · [hikeru1@icloud.com](mailto:hikeru1@icloud.com)
